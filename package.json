@@ -1,0 +1,13 @@
+{
+  "name": "bfx-learn-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BFX Learn redesign — static site with Three.js motion graphics",
+  "scripts": {
+    "dev": "npx --yes serve -l 5173 .",
+    "start": "npx --yes serve -l 5173 ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
